@@ -1,0 +1,74 @@
+[
+  {
+    "id": "air",
+    "name": "Air",
+    "solid": false,
+    "alpha": 0.0
+  },
+  {
+    "id": "stone",
+    "name": "Stone",
+    "solid": true,
+    "alpha": 1.0,
+    "textures": {
+      "side": [1, 63],
+      "top": [1, 63],
+      "bottom": [1, 63]
+    }
+  },
+  {
+    "id": "dirt",
+    "name": "Dirt",
+    "solid": true,
+    "alpha": 1.0,
+    "textures": {
+      "side": [2, 63],
+      "top": [2, 63],
+      "bottom": [2, 63]
+    }
+  },
+  {
+    "id": "grass",
+    "name": "Grass Block",
+    "solid": true,
+    "alpha": 1.0,
+    "textures": {
+      "side": [3, 63],
+      "top": [0, 63],
+      "bottom": [2, 63]
+    }
+  },
+  {
+    "id": "water",
+    "name": "Water",
+    "solid": false,
+    "alpha": 0.5,
+    "textures": {
+      "side": [32, 56],
+      "top": [62, 60],
+      "bottom": [62, 60]
+    }
+  },
+  {
+    "id": "diamond_block",
+    "name": "Diamond Block",
+    "solid": true,
+    "alpha": 1.0,
+    "textures": {
+      "side": [24, 63],
+      "top": [24, 63],
+      "bottom": [24, 63]
+    }
+  },
+  {
+    "id": "gravel",
+    "name": "Gravel",
+    "solid": true,
+    "alpha": 1.0,
+    "textures": {
+      "side": [19, 63],
+      "top": [19, 63],
+      "bottom": [19, 63]
+    }
+  }
+]

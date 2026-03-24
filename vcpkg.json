@@ -1,0 +1,19 @@
+{
+  "dependencies": [
+    "glad",
+    "glfw3",
+    "glm",
+    "opencv4",
+    "nlohmann-json",
+    "stb",
+    {
+      "name": "imgui",
+      "features": ["glfw-binding", "opengl3-binding"]
+    },
+    "imguizmo",
+    "nativefiledialog-extended",
+    "openal-soft",
+    "tinyobjloader",
+    "entt"
+  ]
+}
